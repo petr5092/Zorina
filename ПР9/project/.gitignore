@@ -1,0 +1,5 @@
+/msgq_recv
+/msgq_send
+/shared_posix
+/shm_read
+/shm_write

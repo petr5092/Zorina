@@ -1,0 +1,7 @@
+$ ./shm_write KEYFILE
+Writer ready
+Write block 1: A, 1023 bytes
+Write block 2: B, 1023 bytes
+Write block 3: C, 1023 bytes
+Write block 4: D, 1023 bytes
+Write block 5: E, 1023 bytes

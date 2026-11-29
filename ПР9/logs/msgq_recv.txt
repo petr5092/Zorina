@@ -1,0 +1,5 @@
+$ ./msgq_recv /tmp/vsrv-simple-y0lf07ii/key
+Received: this is line 1
+Received: this is line 2
+Received: 
+Received: end

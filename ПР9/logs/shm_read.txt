@@ -1,0 +1,6 @@
+$ ./shm_read /tmp/vsrv-simple-y0lf07ii/key
+Read block 1: A, 1023 bytes
+Read block 2: B, 1023 bytes
+Read block 3: C, 1023 bytes
+Read block 4: D, 1023 bytes
+Read block 5: E, 1023 bytes

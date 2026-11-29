@@ -1,0 +1,4 @@
+$ ./sem_server KEYFILE
+Server ready
+$ ./sem_client KEYFILE
+Client read: Shared data protected by semaphore

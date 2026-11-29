@@ -1,0 +1,11 @@
+$ ./fifo_server REQUEST RESPONSE
+Server ready
+Server received: LINUX IPCs
+Server received: Inter Process Communication
+Server received: 
+Server received: end
+
+Client output:
+Client received: sCPI XUNIL
+Client received: noitacinummoC ssecorP retnI
+Client received: 

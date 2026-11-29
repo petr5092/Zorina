@@ -1,0 +1,5 @@
+$ ./msgq_send KEYFILE
+Sender ready
+Sent: this is line 1
+Sent: this is line 2
+Sent: 

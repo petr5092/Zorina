@@ -1,0 +1,4 @@
+$ ./pipeline sort file1
+apple
+banana
+pear

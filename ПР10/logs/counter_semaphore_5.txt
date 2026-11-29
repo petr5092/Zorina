@@ -1,0 +1,2 @@
+$ ./counter sem
+semaphore: expected=20000 actual=20000

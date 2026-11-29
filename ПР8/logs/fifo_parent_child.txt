@@ -1,0 +1,2 @@
+$ ./fifo_demo /tmp/vsrv-simple-y0lf07ii/parent.fifo
+FIFO child received: Hello from parent through FIFO!
