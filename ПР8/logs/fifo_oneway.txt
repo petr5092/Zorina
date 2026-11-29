@@ -1,0 +1,8 @@
+$ ./fifo_server REQUEST
+Server ready
+Server received: LINUX IPCs
+Server received: Inter Process Communication
+Server received: 
+Server received: end
+
+Client output:

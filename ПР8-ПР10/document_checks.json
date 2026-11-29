@@ -1,0 +1,40 @@
+{
+  "reference": "C:\\Users\\Пётр\\Desktop\\vsrv\\Шибанов_П.Г._ПВБО-01-24_ВСРВ_ПР7.docx",
+  "reference_sha256": "3c31c4139fe42d0fc4cbf12a189fce27b67b36a0386b52a93293ddc29df27110",
+  "reports": [
+    {
+      "practice": 8,
+      "file": "C:\\Users\\Пётр\\Desktop\\vsrv\\Шибанов_П.Г._ПВБО-01-24_ВСРВ_ПР8.docx",
+      "sha256": "a5fba9574b489021c56b0b7661a62b55eeb55615855b5226f89adf0d0f2276a4",
+      "content": "PASS",
+      "styles": "PASS",
+      "footer": "PASS",
+      "crest": "PASS",
+      "pages": 10,
+      "visual_review": "PASS: all final pages inspected"
+    },
+    {
+      "practice": 9,
+      "file": "C:\\Users\\Пётр\\Desktop\\vsrv\\Шибанов_П.Г._ПВБО-01-24_ВСРВ_ПР9.docx",
+      "sha256": "2916384d7620e77bf9f63040c19339c539fb6db412749d58f378f06ae6b5a6b0",
+      "content": "PASS",
+      "styles": "PASS",
+      "footer": "PASS",
+      "crest": "PASS",
+      "pages": 10,
+      "visual_review": "PASS: all final pages inspected"
+    },
+    {
+      "practice": 10,
+      "file": "C:\\Users\\Пётр\\Desktop\\vsrv\\Шибанов_П.Г._ПВБО-01-24_ВСРВ_ПР10.docx",
+      "sha256": "b5ba5041c61fc192c7282975130b8a8dd3135fc3fdfba84f38117a9da44efcbc",
+      "content": "PASS",
+      "styles": "PASS",
+      "footer": "PASS",
+      "crest": "PASS",
+      "pages": 9,
+      "visual_review": "PASS: all final pages inspected"
+    }
+  ],
+  "version": "minimal C examples, no error/argument checks"
+}

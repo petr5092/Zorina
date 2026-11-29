@@ -1,0 +1,2 @@
+$ ./counter
+unsafe: expected=20000 actual=10117

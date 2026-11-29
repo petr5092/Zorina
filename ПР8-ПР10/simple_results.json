@@ -1,0 +1,76 @@
+{
+  "all_passed": true,
+  "workdir": "/tmp/vsrv-simple-y0lf07ii",
+  "before": {
+    "shm": [],
+    "sem": [],
+    "msg": []
+  },
+  "after": {
+    "shm": [],
+    "sem": [],
+    "msg": []
+  },
+  "counter": [
+    {
+      "trial": 1,
+      "mode": "unsafe",
+      "expected": 20000,
+      "actual": 10142
+    },
+    {
+      "trial": 1,
+      "mode": "semaphore",
+      "expected": 20000,
+      "actual": 20000
+    },
+    {
+      "trial": 2,
+      "mode": "unsafe",
+      "expected": 20000,
+      "actual": 10158
+    },
+    {
+      "trial": 2,
+      "mode": "semaphore",
+      "expected": 20000,
+      "actual": 20000
+    },
+    {
+      "trial": 3,
+      "mode": "unsafe",
+      "expected": 20000,
+      "actual": 10117
+    },
+    {
+      "trial": 3,
+      "mode": "semaphore",
+      "expected": 20000,
+      "actual": 20000
+    },
+    {
+      "trial": 4,
+      "mode": "unsafe",
+      "expected": 20000,
+      "actual": 10011
+    },
+    {
+      "trial": 4,
+      "mode": "semaphore",
+      "expected": 20000,
+      "actual": 20000
+    },
+    {
+      "trial": 5,
+      "mode": "unsafe",
+      "expected": 20000,
+      "actual": 10000
+    },
+    {
+      "trial": 5,
+      "mode": "semaphore",
+      "expected": 20000,
+      "actual": 20000
+    }
+  ]
+}

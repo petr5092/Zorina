@@ -1,0 +1,4 @@
+$ who | wc -l
+0
+$ ./pipeline who
+0

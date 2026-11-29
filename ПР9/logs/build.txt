@@ -1,0 +1,6 @@
+$ make --always-make
+gcc -std=c11 -D_POSIX_C_SOURCE=200809L shared_posix.c -o shared_posix -pthread -lrt
+gcc -std=c11 -D_POSIX_C_SOURCE=200809L shm_write.c -o shm_write -pthread -lrt
+gcc -std=c11 -D_POSIX_C_SOURCE=200809L shm_read.c -o shm_read -pthread -lrt
+gcc -std=c11 -D_POSIX_C_SOURCE=200809L msgq_send.c -o msgq_send -pthread -lrt
+gcc -std=c11 -D_POSIX_C_SOURCE=200809L msgq_recv.c -o msgq_recv -pthread -lrt

@@ -1,0 +1,6 @@
+$ make --always-make
+gcc -std=c11 -D_POSIX_C_SOURCE=200809L pipeline.c -o pipeline -pthread -lrt
+gcc -std=c11 -D_POSIX_C_SOURCE=200809L pipe_demo.c -o pipe_demo -pthread -lrt
+gcc -std=c11 -D_POSIX_C_SOURCE=200809L fifo_demo.c -o fifo_demo -pthread -lrt
+gcc -std=c11 -D_POSIX_C_SOURCE=200809L fifo_server.c -o fifo_server -pthread -lrt
+gcc -std=c11 -D_POSIX_C_SOURCE=200809L fifo_client.c -o fifo_client -pthread -lrt

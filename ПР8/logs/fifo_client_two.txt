@@ -1,0 +1,4 @@
+$ ./fifo_client /tmp/vsrv-simple-y0lf07ii/request.fifo /tmp/vsrv-simple-y0lf07ii/response.fifo
+Client received: sCPI XUNIL
+Client received: noitacinummoC ssecorP retnI
+Client received: 

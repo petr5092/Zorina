@@ -1,0 +1,3 @@
+$ ./pipe_demo two
+Child received: Hello from parent!
+Parent received: ACK

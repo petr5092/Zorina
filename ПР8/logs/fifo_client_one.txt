@@ -1,0 +1,1 @@
+$ ./fifo_client /tmp/vsrv-simple-y0lf07ii/request.fifo

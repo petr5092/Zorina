@@ -1,0 +1,4 @@
+$ ls | wc -l
+12
+$ ./pipeline ls
+12

@@ -1,0 +1,5 @@
+$ make --always-make
+gcc -std=c11 -D_POSIX_C_SOURCE=200809L counter.c -o counter -pthread -lrt
+gcc -std=c11 -D_POSIX_C_SOURCE=200809L sem_server.c -o sem_server -pthread -lrt
+gcc -std=c11 -D_POSIX_C_SOURCE=200809L sem_client.c -o sem_client -pthread -lrt
+gcc -std=c11 -D_POSIX_C_SOURCE=200809L mutex_counter.c -o mutex_counter -pthread -lrt
