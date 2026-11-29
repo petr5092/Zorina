@@ -1,0 +1,7 @@
+
+elf_demo:     file format elf64-x86-64
+
+Contents of section .rodata:
+ 2000 01000200 00000000 454c4620 64656d6f  ........ELF demo
+ 2010 0025733a 20696e69 7469616c 697a6564  .%s: initialized
+ 2020 3d256420 7a65726f 3d25640a 00        =%d zero=%d..   

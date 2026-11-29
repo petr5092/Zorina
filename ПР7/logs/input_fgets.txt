@@ -1,0 +1,5 @@
+$ ./input_timeout fgets
+Waiting up to 10 seconds (fgets).
+Спасибо
+
+exit_status=0

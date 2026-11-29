@@ -1,0 +1,28 @@
+Commands: start N (1..4), run, list, quit. Ctrl+C stops scheduling.
+pr7> start 2
+CREATED job=1 pid=281 state=STOPPED
+CREATED job=2 pid=282 state=STOPPED
+pr7> run
+RUN job=1 quantum=1
+job=1 pid=281 tick=1
+job=1 pid=281 tick=2
+job=1 pid=281 tick=3
+job=1 pid=281 tick=4
+job=1 pid=281 tick=5
+STOP job=1
+RUN job=2 quantum=1
+job=2 pid=282 tick=1
+^CSTOP job=2
+SHELL: all jobs stopped; Ctrl+C returned control.
+pr7> list
+quit
+job=1 pid=281 state=STOPPED
+job=2 pid=282 state=STOPPED
+pr7> All jobs collected. Goodbye.
+
+$ ps -o pid,ppid,stat -p JOB_PIDS (at shell prompt)
+    PID    PPID STAT
+    281     280 T
+    282     280 T
+
+All worker PIDs ceased to exist after quit.

@@ -1,0 +1,35 @@
+INPUT: [1, 2, 2, 3, 4, 4, 4, 8]
+Enter N (1..10000), then N integer values:
+mean=3.5
+median=3.5
+modes=4 frequency=3
+
+INPUT: [1, 1, 2, 2, 3]
+Enter N (1..10000), then N integer values:
+mean=1.8
+median=2
+modes=1,2 frequency=2
+
+INPUT: [3, 1, 2]
+Enter N (1..10000), then N integer values:
+mean=2
+median=2
+modes=none (no repeated values)
+
+INPUT: [-5, -5, 0, 10]
+Enter N (1..10000), then N integer values:
+mean=0
+median=-2.5
+modes=-5 frequency=2
+
+INPUT: [7]
+Enter N (1..10000), then N integer values:
+mean=7
+median=7
+modes=none (no repeated values)
+
+INPUT: [-2147483648, 2147483647]
+Enter N (1..10000), then N integer values:
+mean=-0.5
+median=-0.5
+modes=none (no repeated values)

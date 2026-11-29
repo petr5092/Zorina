@@ -1,0 +1,432 @@
+{
+  "environment": "2026-11-08T19:35:01+03:00\nLinux DESKTOP-SK0R2E2 6.18.54.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct  6 19:13:07 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux\ngcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nGNU Make 4.3\nglibc 2.39\n",
+  "checks": [
+    {
+      "name": "PR5 strict C89 build",
+      "passed": true,
+      "detail": "gcc -D_POSIX_C_SOURCE=200809L -std=c89 -Wall -Wextra -pedantic -Werror -g array1d.c -o array1d\ngcc -D_POSIX_C_SOURCE=200809L -std=c89 -Wall -Wextra -pedantic -Werror -g array2d.c -o array2d\ngcc -D_POSIX_C_SOURCE=200809L -std=c89 -Wall -Wextra -pedantic -Werror -g stats26.c -o stats26\n"
+    },
+    {
+      "name": "PR6 strict C89 build",
+      "passed": true,
+      "detail": "gcc -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 -fPIE -pie elf_demo.c -o elf_demo\ngcc -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 -fno-pie -no-pie elf_demo.c -o elf_exec\ngcc -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 -fPIC -c elf_demo.c -o elf_demo.o\ngcc -shared elf_demo.o -o libelfdemo.so\ncp elf_demo elf_stripped\nstrip elf_stripped\n"
+    },
+    {
+      "name": "PR7 strict C89 build",
+      "passed": true,
+      "detail": "gcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 pulse_base.c common.c -o pulse_base\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 pulse.c common.c -o pulse\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 dividebyzero1.c common.c -o dividebyzero1\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 dividebyzero2.c common.c -o dividebyzero2\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 signal_shell.c common.c -o signal_shell\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 termcap_view.c common.c -o termcap_view\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 input_timeout.c common.c -o input_timeout\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 fgets_interrupt.c common.c -o fgets_interrupt\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 sleep_alarm_base.c common.c -o sleep_alarm_base\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 sleep_alarm.c common.c -o sleep_alarm\n"
+    },
+    {
+      "name": "PR5 1D address stride",
+      "passed": true,
+      "detail": "N=5 sizeof(int)=4 sizeof(int*)=8\na[0]=10 address=0x5bcaa0bda2a0 offset=0 bytes\na[1]=20 address=0x5bcaa0bda2a4 offset=4 bytes\na[2]=30 address=0x5bcaa0bda2a8 offset=8 bytes\na[3]=40 address=0x5bcaa0bda2ac offset=12 bytes\na[4]=50 address=0x5bcaa0bda2b0 offset=16 bytes\nrealloc: N=7 first=10 last_old=50 new_values=0,0\nMemory released; pointer reset to NULL.\n"
+    },
+    {
+      "name": "PR5 2D address stride",
+      "passed": true,
+      "detail": "rows=3 cols=4 N=12 sizeof(int)=4 initial=0\na[0][0]=1 address=0x5ceace7d72a0 offset=0 bytes\na[0][1]=2 address=0x5ceace7d72a4 offset=4 bytes\na[0][2]=3 address=0x5ceace7d72a8 offset=8 bytes\na[0][3]=4 address=0x5ceace7d72ac offset=12 bytes\na[1][0]=5 address=0x5ceace7d72b0 offset=16 bytes\na[1][1]=6 address=0x5ceace7d72b4 offset=20 bytes\na[1][2]=7 address=0x5ceace7d72b8 offset=24 bytes\na[1][3]=8 address=0x5ceace7d72bc offset=28 bytes\na[2][0]=9 address=0x5ceace7d72c0 offset=32 bytes\na[2][1]=10 address=0x5ceace7d72c4 offset=36 bytes\na[2][2]=11 address=0x5ceace7d72c8 offset=40 bytes\na[2][3]=12 address=0x5ceace7d72cc offset=44 bytes\nrow_stride=16 bytes; row pointers occupy 24 bytes\nBoth allocations released.\n"
+    },
+    {
+      "name": "PR5 statistics one mode",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=3.5\nmedian=3.5\nmodes=4 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics tied modes",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.8\nmedian=2\nmodes=1,2 frequency=2\n"
+    },
+    {
+      "name": "PR5 statistics unique",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=2\nmedian=2\nmodes=none (no repeated values)\n"
+    },
+    {
+      "name": "PR5 statistics negative",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=0\nmedian=-2.5\nmodes=-5 frequency=2\n"
+    },
+    {
+      "name": "PR5 statistics singleton",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=7\nmedian=7\nmodes=none (no repeated values)\n"
+    },
+    {
+      "name": "PR5 statistics integer extremes",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-0.5\nmedian=-0.5\nmodes=none (no repeated values)\n"
+    },
+    {
+      "name": "PR5 statistics random 1",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-0.25\nmedian=-1\nmodes=-8,7 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 2",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-0.95\nmedian=2\nmodes=-18,-14,2,6,18 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 3",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-2.743589744\nmedian=-3\nmodes=-18 frequency=5\n"
+    },
+    {
+      "name": "PR5 statistics random 4",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-5\nmedian=-6\nmodes=none (no repeated values)\n"
+    },
+    {
+      "name": "PR5 statistics random 5",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-3.037037037\nmedian=-6.5\nmodes=-7 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 6",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.166666667\nmedian=-1\nmodes=-4,18 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 7",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-1.633333333\nmedian=-3\nmodes=-14 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 8",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.388888889\nmedian=0.5\nmodes=-14,-6,-1 frequency=2\n"
+    },
+    {
+      "name": "PR5 statistics random 9",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=0.8888888889\nmedian=-1\nmodes=8 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 10",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.625\nmedian=3\nmodes=2,3,12 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 11",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.055555556\nmedian=1\nmodes=-11,17 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 12",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=8\nmedian=8\nmodes=none (no repeated values)\n"
+    },
+    {
+      "name": "PR5 statistics random 13",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=3.875\nmedian=2.5\nmodes=-3,-2,2,11 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 14",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-1.288461538\nmedian=-1.5\nmodes=-8 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 15",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=2.875\nmedian=2\nmodes=-1,8 frequency=2\n"
+    },
+    {
+      "name": "PR5 statistics random 16",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-2.8\nmedian=-3.5\nmodes=-17,11 frequency=2\n"
+    },
+    {
+      "name": "PR5 statistics random 17",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-1.888888889\nmedian=-2\nmodes=-19,-2,17 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 18",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-0.5135135135\nmedian=-2\nmodes=-20,-9,-2 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 19",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-0.6956521739\nmedian=-1\nmodes=-12 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 20",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.666666667\nmedian=1\nmodes=-12,1,17 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 21",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=0.2745098039\nmedian=1\nmodes=4,12 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 22",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=0.5294117647\nmedian=1\nmodes=10 frequency=5\n"
+    },
+    {
+      "name": "PR5 statistics random 23",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=5.777777778\nmedian=7\nmodes=11 frequency=2\n"
+    },
+    {
+      "name": "PR5 statistics random 24",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=0.9298245614\nmedian=3\nmodes=5 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 25",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.648648649\nmedian=2\nmodes=-4 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 26",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=5.230769231\nmedian=5\nmodes=5 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 27",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.16\nmedian=2.5\nmodes=19 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 28",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=0.2363636364\nmedian=2\nmodes=18 frequency=5\n"
+    },
+    {
+      "name": "PR5 statistics random 29",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-1.120689655\nmedian=-1.5\nmodes=-12 frequency=5\n"
+    },
+    {
+      "name": "PR5 statistics random 30",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.333333333\nmedian=3.5\nmodes=-19 frequency=4\n"
+    },
+    {
+      "name": "PR5 reject invalid '0\\n'",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR5 reject invalid '-1\\n'",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR5 reject invalid 'abc\\n'",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR5 reject invalid '10001\\n'",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR5 reject invalid '2\\n1\\n'",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR5 reject invalid '1\\n2147483648\\n'",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR5 reject invalid '1\\nx\\n'",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR5 reject dimension ./array1d 0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR5 reject dimension ./array2d 10000 10000",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR5 sanitizer build array1d",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR5 sanitizer array1d",
+      "passed": true,
+      "detail": "N=5 sizeof(int)=4 sizeof(int*)=8\na[0]=10 address=0x503000000040 offset=0 bytes\na[1]=20 address=0x503000000044 offset=4 bytes\na[2]=30 address=0x503000000048 offset=8 bytes\na[3]=40 address=0x50300000004c offset=12 bytes\na[4]=50 address=0x503000000050 offset=16 bytes\nrealloc: N=7 first=10 last_old=50 new_values=0,0\nMemory released; pointer reset to NULL.\n"
+    },
+    {
+      "name": "PR5 sanitizer build array2d",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR5 sanitizer array2d",
+      "passed": true,
+      "detail": "rows=3 cols=4 N=12 sizeof(int)=4 initial=0\na[0][0]=1 address=0x504000000010 offset=0 bytes\na[0][1]=2 address=0x504000000014 offset=4 bytes\na[0][2]=3 address=0x504000000018 offset=8 bytes\na[0][3]=4 address=0x50400000001c offset=12 bytes\na[1][0]=5 address=0x504000000020 offset=16 bytes\na[1][1]=6 address=0x504000000024 offset=20 bytes\na[1][2]=7 address=0x504000000028 offset=24 bytes\na[1][3]=8 address=0x50400000002c offset=28 bytes\na[2][0]=9 address=0x504000000030 offset=32 bytes\na[2][1]=10 address=0x504000000034 offset=36 bytes\na[2][2]=11 address=0x504000000038 offset=40 bytes\na[2][3]=12 address=0x50400000003c offset=44 bytes\nrow_stride=16 bytes; row pointers occupy 24 bytes\nBoth allocations released.\n"
+    },
+    {
+      "name": "PR5 sanitizer build stats26",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR5 sanitizer stats26",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=2.4\nmedian=3\nmodes=3 frequency=3\n"
+    },
+    {
+      "name": "PR6 complete ELF analysis",
+      "passed": true,
+      "detail": "sh ./analyze.sh\nAnalysis saved in ../logs\n"
+    },
+    {
+      "name": "PR6 ELF magic elf_demo",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR6 ELF magic elf_exec",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR6 ELF magic elf_demo.o",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR6 ELF magic libelfdemo.so",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR6 ELF magic elf_stripped",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR6 ET_REL / ET_EXEC / ET_DYN",
+      "passed": true,
+      "detail": "{'elf_demo': 3, 'elf_exec': 2, 'elf_demo.o': 1, 'libelfdemo.so': 3, 'elf_stripped': 3}"
+    },
+    {
+      "name": "PR7 real termcap conversion",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR7 demo pulse_base",
+      "passed": true,
+      "detail": "Pid1 is alive\nPid2 is alive\nPid1 is alivePid2 is alive\n\nPid1 is alivePid2 is alive\n\nParent: first child stopped\nPid2 is alive\nPid2 is alive\nPid2 is alive\nParent: first child continued\nPid1 is alive\nPid2 is alive\nPid1 is alive\nPid2 is alive\nPid1 is alive\nPid2 is alive\nParent: both children collected\n"
+    },
+    {
+      "name": "PR7 demo pulse",
+      "passed": true,
+      "detail": "READY: both children stopped\nworker=1 pid=275 alive\nworker=2 pid=276 alive\nworker=2 pid=276 alive\nworker=1 pid=275 alive\nworker=1 pid=275 alive\nworker=2 pid=276 alive\nworker=2 pid=276 alive\nworker=1 pid=275 alive\nSTOP: child 1, child 2 continues\nworker=2 pid=276 alive\nworker=2 pid=276 alive\nworker=2 pid=276 alive\nworker=2 pid=276 alive\nCONT: child 1\nworker=1 pid=275 alive\nworker=2 pid=276 alive\nworker=1 pid=275 alive\nworker=2 pid=276 alive\nworker=1 pid=275 alive\nworker=2 pid=276 alive\nworker=1 pid=275 alive\nworker=2 pid=276 alive\nworker=1 graceful exit\nREAP: pid=275 exit=0\nworker=2 graceful exit\nREAP: pid=276 exit=0\n"
+    },
+    {
+      "name": "PR7 demo dividebyzero1",
+      "passed": true,
+      "detail": "Intentional integer division by zero (undefined behavior in C).\n"
+    },
+    {
+      "name": "PR7 demo dividebyzero2",
+      "passed": true,
+      "detail": "Intentional integer division by zero on this Linux/x86-64 host.\nReceived SIGFPE; terminating safely.\n"
+    },
+    {
+      "name": "PR7 demo sleep_alarm_base",
+      "passed": true,
+      "detail": "alarm/pause baseline finished\n"
+    },
+    {
+      "name": "PR7 shell created two jobs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR7 Ctrl+C stopped all jobs",
+      "passed": true,
+      "detail": "    PID    PPID STAT\n    281     280 T\n    282     280 T\n"
+    },
+    {
+      "name": "PR7 shell clean exit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR7 viewer y/n/r",
+      "passed": true,
+      "detail": "/etc/termcap is absent; using fixtures/termcap (infocmp -Cr xterm).\nFILE=fixtures/termcap; press Ctrl+C for y/n/r.\n#\tReconstructed via infocmp from file: /usr/share/terminfo/x/xterm\n# (untranslatable capabilities removed to fit entry within 1023 bytes)\n\nПродолжать? [y/n/r] RESTART offset=0\n#\tReconstructed via infocmp from file: /usr/share/terminfo/x/xterm\n# (untranslatable capabilities removed to fit entry within 1023 bytes)\n\nПродолжать? [y/n/r] # (sgr removed to fit entry within 1023 bytes)\n# (acsc removed to fit entry within 1023 bytes)\n\nПродолжать? [y/n/r] "
+    },
+    {
+      "name": "PR7 input read",
+      "passed": true,
+      "detail": "Waiting up to 10 seconds (read).\nСпасибо\n"
+    },
+    {
+      "name": "PR7 actual 10-second timeout read",
+      "passed": true,
+      "detail": "Waiting up to 10 seconds (read).\nНет ввода\n"
+    },
+    {
+      "name": "PR7 input fgets",
+      "passed": true,
+      "detail": "Waiting up to 10 seconds (fgets).\nСпасибо\n"
+    },
+    {
+      "name": "PR7 actual 10-second timeout fgets",
+      "passed": true,
+      "detail": "Waiting up to 10 seconds (fgets).\nНет ввода\n"
+    },
+    {
+      "name": "PR7 fgets EINTR",
+      "passed": true,
+      "detail": "READY: fgets, alarm=1 second\nresult=NULL signal=1 ferror=1 feof=0 errno=4 EINTR=1\n"
+    },
+    {
+      "name": "PR7 fgets SA_RESTART",
+      "passed": true,
+      "detail": "READY: fgets, alarm=1 second\nresult=DATA signal=1 ferror=0 feof=0 errno=0 EINTR=0\n"
+    },
+    {
+      "name": "PR7 alarm sleep ['2']",
+      "passed": true,
+      "detail": "READY pid=291 sleep=2 previous_alarm=0\nelapsed=2.000 usr1=1 old_alarm_delivered=0 previous_remaining=0\n"
+    },
+    {
+      "name": "PR7 alarm sleep ['2', '5']",
+      "passed": true,
+      "detail": "READY pid=292 sleep=2 previous_alarm=5\nelapsed=2.000 usr1=1 old_alarm_delivered=0 previous_remaining=3\n"
+    },
+    {
+      "name": "PR7 restores later alarm",
+      "passed": true,
+      "detail": "READY pid=292 sleep=2 previous_alarm=5\nelapsed=2.000 usr1=1 old_alarm_delivered=0 previous_remaining=3\n"
+    },
+    {
+      "name": "PR7 alarm sleep ['2', '1']",
+      "passed": true,
+      "detail": "READY pid=293 sleep=2 previous_alarm=1\nelapsed=2.000 usr1=1 old_alarm_delivered=1 previous_remaining=0\n"
+    },
+    {
+      "name": "PR7 delivers earlier alarm",
+      "passed": true,
+      "detail": "READY pid=293 sleep=2 previous_alarm=1\nelapsed=2.000 usr1=1 old_alarm_delivered=1 previous_remaining=0\n"
+    },
+    {
+      "name": "PR7 alarm sleep ['0']",
+      "passed": true,
+      "detail": "READY pid=294 sleep=0 previous_alarm=0\nelapsed=0.000 usr1=0 old_alarm_delivered=0 previous_remaining=0\n"
+    }
+  ],
+  "passed": 85,
+  "total": 85
+}

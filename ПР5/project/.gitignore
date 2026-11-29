@@ -1,0 +1,6 @@
+*.o
+*.so
+core
+/array1d
+/array2d
+/stats26

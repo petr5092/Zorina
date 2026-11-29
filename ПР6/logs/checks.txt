@@ -1,0 +1,13 @@
+PASS elf_demo ELF type 3
+PASS elf_exec ELF type 2
+PASS elf_demo.o ELF type 1
+PASS libelfdemo.so ELF type 3
+PASS elf_stripped ELF type 3
+PASS all four data/code sections
+PASS strip removes debug symbols and reduces size
+PASS header and sections log elf_demo
+PASS header and sections log elf_exec
+PASS header and sections log elf_demo.o
+PASS header and sections log libelfdemo.so
+PASS header and sections log elf_stripped
+PASS header and sections log ps

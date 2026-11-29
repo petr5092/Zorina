@@ -49,7 +49,7 @@ void print_arguments(int argc, char **argv)
     int i;
     printf("Количество аргументов программы (argc): %d\n", argc);
     for (i = 0; i < argc; i++) {
-        printf("  Аргумент argv[%d]: "%s"\n", i, argv[i]);
+        printf("  Аргумент argv[%d]: \"%s\"\n", i, argv[i]);
     }
 }
 

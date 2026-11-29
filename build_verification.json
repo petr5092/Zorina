@@ -1,0 +1,53 @@
+{
+  "all_builds_passed": true,
+  "builds": [
+    {
+      "practice": 3,
+      "command": "make --always-make",
+      "exit": 0,
+      "output": "gcc -std=c89 prog1.c -o prog1\ngcc -std=c89 process.c -o process\ngcc -std=c89 welcome.c -o welcome\ngcc -std=c89 format_io.c -o format_io\n"
+    },
+    {
+      "practice": 4,
+      "command": "make --always-make",
+      "exit": 0,
+      "output": "gcc -std=c89 prog1.c -o prog1\ngcc -std=c89 process.c -o process\ngcc -std=c89 prog1_base.c -o prog1_base\ngcc -std=c89 fork1.c -o fork1\ngcc -std=c89 fork2.c -o fork2\ngcc -std=c89 myexec.c -o myexec\ngcc -std=c89 redirect.c -o redirect\n"
+    },
+    {
+      "practice": 5,
+      "command": "make --always-make",
+      "exit": 0,
+      "output": "gcc -D_POSIX_C_SOURCE=200809L -std=c89 -Wall -Wextra -pedantic -Werror -g array1d.c -o array1d\ngcc -D_POSIX_C_SOURCE=200809L -std=c89 -Wall -Wextra -pedantic -Werror -g array2d.c -o array2d\ngcc -D_POSIX_C_SOURCE=200809L -std=c89 -Wall -Wextra -pedantic -Werror -g stats26.c -o stats26\n"
+    },
+    {
+      "practice": 6,
+      "command": "make --always-make",
+      "exit": 0,
+      "output": "gcc -std=c89 -g -O0 -fPIE -pie elf_demo.c -o elf_demo\ngcc -std=c89 -g -O0 -fno-pie -no-pie elf_demo.c -o elf_exec\ngcc -std=c89 -g -O0 -fPIC -c elf_demo.c -o elf_demo.o\ngcc -shared elf_demo.o -o libelfdemo.so\ncp elf_demo elf_stripped\nstrip elf_stripped\n"
+    },
+    {
+      "practice": 7,
+      "command": "make --always-make",
+      "exit": 0,
+      "output": "gcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 pulse_base.c common.c -o pulse_base\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 pulse.c common.c -o pulse\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 dividebyzero1.c common.c -o dividebyzero1\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 dividebyzero2.c common.c -o dividebyzero2\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 signal_shell.c common.c -o signal_shell\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 termcap_view.c common.c -o termcap_view\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 input_timeout.c common.c -o input_timeout\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 fgets_interrupt.c common.c -o fgets_interrupt\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 sleep_alarm_base.c common.c -o sleep_alarm_base\ngcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 sleep_alarm.c common.c -o sleep_alarm\n"
+    },
+    {
+      "practice": 8,
+      "command": "make --always-make",
+      "exit": 0,
+      "output": "gcc -std=c11 -D_POSIX_C_SOURCE=200809L pipeline.c -o pipeline -pthread -lrt\ngcc -std=c11 -D_POSIX_C_SOURCE=200809L pipe_demo.c -o pipe_demo -pthread -lrt\ngcc -std=c11 -D_POSIX_C_SOURCE=200809L fifo_demo.c -o fifo_demo -pthread -lrt\ngcc -std=c11 -D_POSIX_C_SOURCE=200809L fifo_server.c -o fifo_server -pthread -lrt\ngcc -std=c11 -D_POSIX_C_SOURCE=200809L fifo_client.c -o fifo_client -pthread -lrt\n"
+    },
+    {
+      "practice": 9,
+      "command": "make --always-make",
+      "exit": 0,
+      "output": "gcc -std=c11 -D_POSIX_C_SOURCE=200809L shared_posix.c -o shared_posix -pthread -lrt\ngcc -std=c11 -D_POSIX_C_SOURCE=200809L shm_write.c -o shm_write -pthread -lrt\ngcc -std=c11 -D_POSIX_C_SOURCE=200809L shm_read.c -o shm_read -pthread -lrt\ngcc -std=c11 -D_POSIX_C_SOURCE=200809L msgq_send.c -o msgq_send -pthread -lrt\ngcc -std=c11 -D_POSIX_C_SOURCE=200809L msgq_recv.c -o msgq_recv -pthread -lrt\n"
+    },
+    {
+      "practice": 10,
+      "command": "make --always-make",
+      "exit": 0,
+      "output": "gcc -std=c11 -D_POSIX_C_SOURCE=200809L counter.c -o counter -pthread -lrt\ngcc -std=c11 -D_POSIX_C_SOURCE=200809L sem_server.c -o sem_server -pthread -lrt\ngcc -std=c11 -D_POSIX_C_SOURCE=200809L sem_client.c -o sem_client -pthread -lrt\ngcc -std=c11 -D_POSIX_C_SOURCE=200809L mutex_counter.c -o mutex_counter -pthread -lrt\n"
+    }
+  ]
+}

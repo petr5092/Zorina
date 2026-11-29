@@ -1,0 +1,5 @@
+$ make analyze
+sh ./analyze.sh
+Analysis saved in ../logs
+
+exit_status=0

@@ -1,0 +1,33 @@
+$ make run
+./array1d 5
+N=5 sizeof(int)=4 sizeof(int*)=8
+a[0]=10 address=0x64c213b112a0 offset=0 bytes
+a[1]=20 address=0x64c213b112a4 offset=4 bytes
+a[2]=30 address=0x64c213b112a8 offset=8 bytes
+a[3]=40 address=0x64c213b112ac offset=12 bytes
+a[4]=50 address=0x64c213b112b0 offset=16 bytes
+realloc: N=7 first=10 last_old=50 new_values=0,0
+Memory released; pointer reset to NULL.
+./array2d 3 4
+rows=3 cols=4 N=12 sizeof(int)=4 initial=0
+a[0][0]=1 address=0x5bacaea9b2a0 offset=0 bytes
+a[0][1]=2 address=0x5bacaea9b2a4 offset=4 bytes
+a[0][2]=3 address=0x5bacaea9b2a8 offset=8 bytes
+a[0][3]=4 address=0x5bacaea9b2ac offset=12 bytes
+a[1][0]=5 address=0x5bacaea9b2b0 offset=16 bytes
+a[1][1]=6 address=0x5bacaea9b2b4 offset=20 bytes
+a[1][2]=7 address=0x5bacaea9b2b8 offset=24 bytes
+a[1][3]=8 address=0x5bacaea9b2bc offset=28 bytes
+a[2][0]=9 address=0x5bacaea9b2c0 offset=32 bytes
+a[2][1]=10 address=0x5bacaea9b2c4 offset=36 bytes
+a[2][2]=11 address=0x5bacaea9b2c8 offset=40 bytes
+a[2][3]=12 address=0x5bacaea9b2cc offset=44 bytes
+row_stride=16 bytes; row pointers occupy 24 bytes
+Both allocations released.
+printf '8\n1 2 2 3 4 4 4 8\n' | ./stats26
+Enter N (1..10000), then N integer values:
+mean=3.5
+median=3.5
+modes=4 frequency=3
+
+exit_status=0

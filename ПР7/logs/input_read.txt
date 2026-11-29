@@ -1,0 +1,5 @@
+$ ./input_timeout read
+Waiting up to 10 seconds (read).
+Спасибо
+
+exit_status=0

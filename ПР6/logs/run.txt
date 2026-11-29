@@ -1,0 +1,1 @@
+Executable output: ELF demo: initialized=42 zero=0

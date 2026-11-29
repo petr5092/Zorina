@@ -1,0 +1,85 @@
+PASS PR5 strict C89 build
+PASS PR6 strict C89 build
+PASS PR7 strict C89 build
+PASS PR5 1D address stride
+PASS PR5 2D address stride
+PASS PR5 statistics one mode
+PASS PR5 statistics tied modes
+PASS PR5 statistics unique
+PASS PR5 statistics negative
+PASS PR5 statistics singleton
+PASS PR5 statistics integer extremes
+PASS PR5 statistics random 1
+PASS PR5 statistics random 2
+PASS PR5 statistics random 3
+PASS PR5 statistics random 4
+PASS PR5 statistics random 5
+PASS PR5 statistics random 6
+PASS PR5 statistics random 7
+PASS PR5 statistics random 8
+PASS PR5 statistics random 9
+PASS PR5 statistics random 10
+PASS PR5 statistics random 11
+PASS PR5 statistics random 12
+PASS PR5 statistics random 13
+PASS PR5 statistics random 14
+PASS PR5 statistics random 15
+PASS PR5 statistics random 16
+PASS PR5 statistics random 17
+PASS PR5 statistics random 18
+PASS PR5 statistics random 19
+PASS PR5 statistics random 20
+PASS PR5 statistics random 21
+PASS PR5 statistics random 22
+PASS PR5 statistics random 23
+PASS PR5 statistics random 24
+PASS PR5 statistics random 25
+PASS PR5 statistics random 26
+PASS PR5 statistics random 27
+PASS PR5 statistics random 28
+PASS PR5 statistics random 29
+PASS PR5 statistics random 30
+PASS PR5 reject invalid '0\n'
+PASS PR5 reject invalid '-1\n'
+PASS PR5 reject invalid 'abc\n'
+PASS PR5 reject invalid '10001\n'
+PASS PR5 reject invalid '2\n1\n'
+PASS PR5 reject invalid '1\n2147483648\n'
+PASS PR5 reject invalid '1\nx\n'
+PASS PR5 reject dimension ./array1d 0
+PASS PR5 reject dimension ./array2d 10000 10000
+PASS PR5 sanitizer build array1d
+PASS PR5 sanitizer array1d
+PASS PR5 sanitizer build array2d
+PASS PR5 sanitizer array2d
+PASS PR5 sanitizer build stats26
+PASS PR5 sanitizer stats26
+PASS PR6 complete ELF analysis
+PASS PR6 ELF magic elf_demo
+PASS PR6 ELF magic elf_exec
+PASS PR6 ELF magic elf_demo.o
+PASS PR6 ELF magic libelfdemo.so
+PASS PR6 ELF magic elf_stripped
+PASS PR6 ET_REL / ET_EXEC / ET_DYN
+PASS PR7 real termcap conversion
+PASS PR7 demo pulse_base
+PASS PR7 demo pulse
+PASS PR7 demo dividebyzero1
+PASS PR7 demo dividebyzero2
+PASS PR7 demo sleep_alarm_base
+PASS PR7 shell created two jobs
+PASS PR7 Ctrl+C stopped all jobs
+PASS PR7 shell clean exit
+PASS PR7 viewer y/n/r
+PASS PR7 input read
+PASS PR7 actual 10-second timeout read
+PASS PR7 input fgets
+PASS PR7 actual 10-second timeout fgets
+PASS PR7 fgets EINTR
+PASS PR7 fgets SA_RESTART
+PASS PR7 alarm sleep ['2']
+PASS PR7 alarm sleep ['2', '5']
+PASS PR7 restores later alarm
+PASS PR7 alarm sleep ['2', '1']
+PASS PR7 delivers earlier alarm
+PASS PR7 alarm sleep ['0']

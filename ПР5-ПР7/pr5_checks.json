@@ -1,0 +1,287 @@
+{
+  "environment": "2026-11-09T14:51:36+03:00\nLinux DESKTOP-SK0R2E2 6.18.54.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct  6 19:13:07 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux\ngcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nGNU Make 4.3\nglibc 2.39\n",
+  "passed": 56,
+  "total": 56,
+  "checks": [
+    {
+      "name": "PR5 make all without a project header",
+      "passed": true,
+      "detail": "gcc -D_POSIX_C_SOURCE=200809L -std=c89 -Wall -Wextra -pedantic -Werror -g array1d.c -o array1d\ngcc -D_POSIX_C_SOURCE=200809L -std=c89 -Wall -Wextra -pedantic -Werror -g array2d.c -o array2d\ngcc -D_POSIX_C_SOURCE=200809L -std=c89 -Wall -Wextra -pedantic -Werror -g stats26.c -o stats26\n"
+    },
+    {
+      "name": "PR5 no input.h dependency",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR5 make run demonstrates three programs",
+      "passed": true,
+      "detail": "./array1d 5\nN=5 sizeof(int)=4 sizeof(int*)=8\na[0]=10 address=0x64c213b112a0 offset=0 bytes\na[1]=20 address=0x64c213b112a4 offset=4 bytes\na[2]=30 address=0x64c213b112a8 offset=8 bytes\na[3]=40 address=0x64c213b112ac offset=12 bytes\na[4]=50 address=0x64c213b112b0 offset=16 bytes\nrealloc: N=7 first=10 last_old=50 new_values=0,0\nMemory released; pointer reset to NULL.\n./array2d 3 4\nrows=3 cols=4 N=12 sizeof(int)=4 initial=0\na[0][0]=1 address=0x5bacaea9b2a0 offset=0 bytes\na[0][1]=2 address=0x5bacaea9b2a4 offset=4 bytes\na[0][2]=3 address=0x5bacaea9b2a8 offset=8 bytes\na[0][3]=4 address=0x5bacaea9b2ac offset=12 bytes\na[1][0]=5 address=0x5bacaea9b2b0 offset=16 bytes\na[1][1]=6 address=0x5bacaea9b2b4 offset=20 bytes\na[1][2]=7 address=0x5bacaea9b2b8 offset=24 bytes\na[1][3]=8 address=0x5bacaea9b2bc offset=28 bytes\na[2][0]=9 address=0x5bacaea9b2c0 offset=32 bytes\na[2][1]=10 address=0x5bacaea9b2c4 offset=36 bytes\na[2][2]=11 address=0x5bacaea9b2c8 offset=40 bytes\na[2][3]=12 address=0x5bacaea9b2cc offset=44 bytes\nrow_stride=16 bytes; row pointers occupy 24 bytes\nBoth allocations released.\nprintf '8\\n1 2 2 3 4 4 4 8\\n' | ./stats26\nEnter N (1..10000), then N integer values:\nmean=3.5\nmedian=3.5\nmodes=4 frequency=3\n"
+    },
+    {
+      "name": "PR5 address strides array1d",
+      "passed": true,
+      "detail": "N=5 sizeof(int)=4 sizeof(int*)=8\na[0]=10 address=0x62958cad42a0 offset=0 bytes\na[1]=20 address=0x62958cad42a4 offset=4 bytes\na[2]=30 address=0x62958cad42a8 offset=8 bytes\na[3]=40 address=0x62958cad42ac offset=12 bytes\na[4]=50 address=0x62958cad42b0 offset=16 bytes\nrealloc: N=7 first=10 last_old=50 new_values=0,0\nMemory released; pointer reset to NULL.\n"
+    },
+    {
+      "name": "PR5 address strides array2d",
+      "passed": true,
+      "detail": "rows=3 cols=4 N=12 sizeof(int)=4 initial=0\na[0][0]=1 address=0x627f043de2a0 offset=0 bytes\na[0][1]=2 address=0x627f043de2a4 offset=4 bytes\na[0][2]=3 address=0x627f043de2a8 offset=8 bytes\na[0][3]=4 address=0x627f043de2ac offset=12 bytes\na[1][0]=5 address=0x627f043de2b0 offset=16 bytes\na[1][1]=6 address=0x627f043de2b4 offset=20 bytes\na[1][2]=7 address=0x627f043de2b8 offset=24 bytes\na[1][3]=8 address=0x627f043de2bc offset=28 bytes\na[2][0]=9 address=0x627f043de2c0 offset=32 bytes\na[2][1]=10 address=0x627f043de2c4 offset=36 bytes\na[2][2]=11 address=0x627f043de2c8 offset=40 bytes\na[2][3]=12 address=0x627f043de2cc offset=44 bytes\nrow_stride=16 bytes; row pointers occupy 24 bytes\nBoth allocations released.\n"
+    },
+    {
+      "name": "PR5 statistics one mode",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=3.5\nmedian=3.5\nmodes=4 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics tied modes",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.8\nmedian=2\nmodes=1,2 frequency=2\n"
+    },
+    {
+      "name": "PR5 statistics unique",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=2\nmedian=2\nmodes=none (no repeated values)\n"
+    },
+    {
+      "name": "PR5 statistics negative",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=0\nmedian=-2.5\nmodes=-5 frequency=2\n"
+    },
+    {
+      "name": "PR5 statistics singleton",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=7\nmedian=7\nmodes=none (no repeated values)\n"
+    },
+    {
+      "name": "PR5 statistics integer extremes",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-0.5\nmedian=-0.5\nmodes=none (no repeated values)\n"
+    },
+    {
+      "name": "PR5 statistics random 1",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-0.25\nmedian=-1\nmodes=-8,7 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 2",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-0.95\nmedian=2\nmodes=-18,-14,2,6,18 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 3",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-2.743589744\nmedian=-3\nmodes=-18 frequency=5\n"
+    },
+    {
+      "name": "PR5 statistics random 4",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-5\nmedian=-6\nmodes=none (no repeated values)\n"
+    },
+    {
+      "name": "PR5 statistics random 5",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-3.037037037\nmedian=-6.5\nmodes=-7 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 6",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.166666667\nmedian=-1\nmodes=-4,18 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 7",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-1.633333333\nmedian=-3\nmodes=-14 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 8",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.388888889\nmedian=0.5\nmodes=-14,-6,-1 frequency=2\n"
+    },
+    {
+      "name": "PR5 statistics random 9",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=0.8888888889\nmedian=-1\nmodes=8 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 10",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.625\nmedian=3\nmodes=2,3,12 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 11",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.055555556\nmedian=1\nmodes=-11,17 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 12",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=8\nmedian=8\nmodes=none (no repeated values)\n"
+    },
+    {
+      "name": "PR5 statistics random 13",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=3.875\nmedian=2.5\nmodes=-3,-2,2,11 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 14",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-1.288461538\nmedian=-1.5\nmodes=-8 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 15",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=2.875\nmedian=2\nmodes=-1,8 frequency=2\n"
+    },
+    {
+      "name": "PR5 statistics random 16",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-2.8\nmedian=-3.5\nmodes=-17,11 frequency=2\n"
+    },
+    {
+      "name": "PR5 statistics random 17",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-1.888888889\nmedian=-2\nmodes=-19,-2,17 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 18",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-0.5135135135\nmedian=-2\nmodes=-20,-9,-2 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 19",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-0.6956521739\nmedian=-1\nmodes=-12 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 20",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.666666667\nmedian=1\nmodes=-12,1,17 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 21",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=0.2745098039\nmedian=1\nmodes=4,12 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 22",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=0.5294117647\nmedian=1\nmodes=10 frequency=5\n"
+    },
+    {
+      "name": "PR5 statistics random 23",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=5.777777778\nmedian=7\nmodes=11 frequency=2\n"
+    },
+    {
+      "name": "PR5 statistics random 24",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=0.9298245614\nmedian=3\nmodes=5 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 25",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.648648649\nmedian=2\nmodes=-4 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 26",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=5.230769231\nmedian=5\nmodes=5 frequency=3\n"
+    },
+    {
+      "name": "PR5 statistics random 27",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.16\nmedian=2.5\nmodes=19 frequency=4\n"
+    },
+    {
+      "name": "PR5 statistics random 28",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=0.2363636364\nmedian=2\nmodes=18 frequency=5\n"
+    },
+    {
+      "name": "PR5 statistics random 29",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=-1.120689655\nmedian=-1.5\nmodes=-12 frequency=5\n"
+    },
+    {
+      "name": "PR5 statistics random 30",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=1.333333333\nmedian=3.5\nmodes=-19 frequency=4\n"
+    },
+    {
+      "name": "PR5 reject invalid '0\\n'",
+      "passed": true,
+      "detail": "Invalid N.\nEnter N (1..10000), then N integer values:\n"
+    },
+    {
+      "name": "PR5 reject invalid '-1\\n'",
+      "passed": true,
+      "detail": "Invalid N.\nEnter N (1..10000), then N integer values:\n"
+    },
+    {
+      "name": "PR5 reject invalid 'abc\\n'",
+      "passed": true,
+      "detail": "Invalid N.\nEnter N (1..10000), then N integer values:\n"
+    },
+    {
+      "name": "PR5 reject invalid '10001\\n'",
+      "passed": true,
+      "detail": "Invalid N.\nEnter N (1..10000), then N integer values:\n"
+    },
+    {
+      "name": "PR5 reject invalid '2\\n1\\n'",
+      "passed": true,
+      "detail": "Invalid or missing integer.\nEnter N (1..10000), then N integer values:\n"
+    },
+    {
+      "name": "PR5 reject invalid '1\\n2147483648\\n'",
+      "passed": true,
+      "detail": "Invalid or missing integer.\nEnter N (1..10000), then N integer values:\n"
+    },
+    {
+      "name": "PR5 reject invalid '1\\nx\\n'",
+      "passed": true,
+      "detail": "Invalid or missing integer.\nEnter N (1..10000), then N integer values:\n"
+    },
+    {
+      "name": "PR5 reject dimension ./array1d 0",
+      "passed": true,
+      "detail": "Usage: ./array1d [N:1..10000]\n"
+    },
+    {
+      "name": "PR5 reject dimension ./array2d 10000 10000",
+      "passed": true,
+      "detail": "At most 10000 elements are permitted.\n"
+    },
+    {
+      "name": "PR5 sanitizer build array1d",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR5 sanitizer array1d",
+      "passed": true,
+      "detail": "N=5 sizeof(int)=4 sizeof(int*)=8\na[0]=10 address=0x503000000040 offset=0 bytes\na[1]=20 address=0x503000000044 offset=4 bytes\na[2]=30 address=0x503000000048 offset=8 bytes\na[3]=40 address=0x50300000004c offset=12 bytes\na[4]=50 address=0x503000000050 offset=16 bytes\nrealloc: N=7 first=10 last_old=50 new_values=0,0\nMemory released; pointer reset to NULL.\n"
+    },
+    {
+      "name": "PR5 sanitizer build array2d",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR5 sanitizer array2d",
+      "passed": true,
+      "detail": "rows=3 cols=4 N=12 sizeof(int)=4 initial=0\na[0][0]=1 address=0x504000000010 offset=0 bytes\na[0][1]=2 address=0x504000000014 offset=4 bytes\na[0][2]=3 address=0x504000000018 offset=8 bytes\na[0][3]=4 address=0x50400000001c offset=12 bytes\na[1][0]=5 address=0x504000000020 offset=16 bytes\na[1][1]=6 address=0x504000000024 offset=20 bytes\na[1][2]=7 address=0x504000000028 offset=24 bytes\na[1][3]=8 address=0x50400000002c offset=28 bytes\na[2][0]=9 address=0x504000000030 offset=32 bytes\na[2][1]=10 address=0x504000000034 offset=36 bytes\na[2][2]=11 address=0x504000000038 offset=40 bytes\na[2][3]=12 address=0x50400000003c offset=44 bytes\nrow_stride=16 bytes; row pointers occupy 24 bytes\nBoth allocations released.\n"
+    },
+    {
+      "name": "PR5 sanitizer build stats26",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "PR5 sanitizer stats26",
+      "passed": true,
+      "detail": "Enter N (1..10000), then N integer values:\nmean=2.4\nmedian=3\nmodes=3 frequency=3\n"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+$ ./array1d 5
+N=5 sizeof(int)=4 sizeof(int*)=8
+a[0]=10 address=0x62958cad42a0 offset=0 bytes
+a[1]=20 address=0x62958cad42a4 offset=4 bytes
+a[2]=30 address=0x62958cad42a8 offset=8 bytes
+a[3]=40 address=0x62958cad42ac offset=12 bytes
+a[4]=50 address=0x62958cad42b0 offset=16 bytes
+realloc: N=7 first=10 last_old=50 new_values=0,0
+Memory released; pointer reset to NULL.
+
+exit_status=0

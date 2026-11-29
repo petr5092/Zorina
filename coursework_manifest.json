@@ -1,0 +1,133 @@
+{
+  "practices": [
+    {
+      "practice": 1,
+      "report": "ПР1\\Отчет_ПР1_ВСРВ.docx",
+      "report_sha256": "a0556716433d3f25edd50a8423a3e4825705941d9969c97525c21733dc4c2eb3",
+      "sources": [],
+      "files": 8
+    },
+    {
+      "practice": 2,
+      "report": "ПР2\\Отчет_ПР2_ВСРВ.docx",
+      "report_sha256": "ebdd93061ff87c54455d2d829e91df930ebc388bcd4467166a32b1a1d67fa182",
+      "sources": [],
+      "files": 12
+    },
+    {
+      "practice": 3,
+      "report": "ПР3\\Отчет_ПР3_ВСРВ.docx",
+      "report_sha256": "012a943217a1062cacc777938cf987f223a1237cac41627085990561d8bd7481",
+      "sources": [
+        "ПР3\\project\\Makefile",
+        "ПР3\\project\\format_io.c",
+        "ПР3\\project\\process.c",
+        "ПР3\\project\\prog1.c",
+        "ПР3\\project\\welcome.c"
+      ],
+      "files": 12
+    },
+    {
+      "practice": 4,
+      "report": "ПР4\\Отчет_ПР4_ВСРВ.docx",
+      "report_sha256": "d2a96559b703eb6b40bbe8c000ecad04c98b8554c18824eb010a622c02f2ae7a",
+      "sources": [
+        "ПР4\\project\\Makefile",
+        "ПР4\\project\\fork1.c",
+        "ПР4\\project\\fork2.c",
+        "ПР4\\project\\myexec.c",
+        "ПР4\\project\\process.c",
+        "ПР4\\project\\prog1.c",
+        "ПР4\\project\\prog1_base.c",
+        "ПР4\\project\\redirect.c"
+      ],
+      "files": 23
+    },
+    {
+      "practice": 5,
+      "report": "ПР5\\Отчет_ПР5_ВСРВ.docx",
+      "report_sha256": "9d210315f330ae2337c6cefce38eb75e6e139d759bbf673adf83af767f81cbe9",
+      "sources": [
+        "ПР5\\project\\Makefile",
+        "ПР5\\project\\array1d.c",
+        "ПР5\\project\\array2d.c",
+        "ПР5\\project\\stats26.c"
+      ],
+      "files": 20
+    },
+    {
+      "practice": 6,
+      "report": "ПР6\\Отчет_ПР6_ВСРВ.docx",
+      "report_sha256": "126996cb872740d08556c9a4b5bfa29dd18dba77a5ba39a1c3a8b1ff74f2a372",
+      "sources": [
+        "ПР6\\project\\Makefile",
+        "ПР6\\project\\analyze.sh",
+        "ПР6\\project\\elf_demo.c"
+      ],
+      "files": 26
+    },
+    {
+      "practice": 7,
+      "report": "ПР7\\Отчет_ПР7_ВСРВ.docx",
+      "report_sha256": "3c31c4139fe42d0fc4cbf12a189fce27b67b36a0386b52a93293ddc29df27110",
+      "sources": [
+        "ПР7\\project\\Makefile",
+        "ПР7\\project\\common.c",
+        "ПР7\\project\\common.h",
+        "ПР7\\project\\dividebyzero1.c",
+        "ПР7\\project\\dividebyzero2.c",
+        "ПР7\\project\\fgets_interrupt.c",
+        "ПР7\\project\\input_timeout.c",
+        "ПР7\\project\\pulse.c",
+        "ПР7\\project\\pulse_base.c",
+        "ПР7\\project\\signal_shell.c",
+        "ПР7\\project\\sleep_alarm.c",
+        "ПР7\\project\\sleep_alarm_base.c",
+        "ПР7\\project\\termcap_view.c"
+      ],
+      "files": 57
+    },
+    {
+      "practice": 8,
+      "report": "ПР8\\Отчет_ПР8_ВСРВ.docx",
+      "report_sha256": "a5fba9574b489021c56b0b7661a62b55eeb55615855b5226f89adf0d0f2276a4",
+      "sources": [
+        "ПР8\\project\\Makefile",
+        "ПР8\\project\\fifo_client.c",
+        "ПР8\\project\\fifo_demo.c",
+        "ПР8\\project\\fifo_server.c",
+        "ПР8\\project\\pipe_demo.c",
+        "ПР8\\project\\pipeline.c"
+      ],
+      "files": 23
+    },
+    {
+      "practice": 9,
+      "report": "ПР9\\Отчет_ПР9_ВСРВ.docx",
+      "report_sha256": "2916384d7620e77bf9f63040c19339c539fb6db412749d58f378f06ae6b5a6b0",
+      "sources": [
+        "ПР9\\project\\Makefile",
+        "ПР9\\project\\msgq_recv.c",
+        "ПР9\\project\\msgq_send.c",
+        "ПР9\\project\\shared.h",
+        "ПР9\\project\\shared_posix.c",
+        "ПР9\\project\\shm_read.c",
+        "ПР9\\project\\shm_write.c"
+      ],
+      "files": 17
+    },
+    {
+      "practice": 10,
+      "report": "ПР10\\Отчет_ПР10_ВСРВ.docx",
+      "report_sha256": "b5ba5041c61fc192c7282975130b8a8dd3135fc3fdfba84f38117a9da44efcbc",
+      "sources": [
+        "ПР10\\project\\Makefile",
+        "ПР10\\project\\counter.c",
+        "ПР10\\project\\mutex_counter.c",
+        "ПР10\\project\\sem_client.c",
+        "ПР10\\project\\sem_server.c"
+      ],
+      "files": 23
+    }
+  ]
+}

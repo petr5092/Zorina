@@ -1,0 +1,6 @@
+$ make -B all
+gcc -D_POSIX_C_SOURCE=200809L -std=c89 -Wall -Wextra -pedantic -Werror -g array1d.c -o array1d
+gcc -D_POSIX_C_SOURCE=200809L -std=c89 -Wall -Wextra -pedantic -Werror -g array2d.c -o array2d
+gcc -D_POSIX_C_SOURCE=200809L -std=c89 -Wall -Wextra -pedantic -Werror -g stats26.c -o stats26
+
+exit_status=0

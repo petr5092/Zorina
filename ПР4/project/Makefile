@@ -1,5 +1,5 @@
 CC = gcc
-CFLAGS = -std=c89 -Wall -pedantic -D_POSIX_C_SOURCE=200809L
+CFLAGS = -std=c89
 
 all: prog1 process prog1_base fork1 fork2 myexec redirect
 

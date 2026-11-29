@@ -1,0 +1,56 @@
+PASS PR5 make all without a project header
+PASS PR5 no input.h dependency
+PASS PR5 make run demonstrates three programs
+PASS PR5 address strides array1d
+PASS PR5 address strides array2d
+PASS PR5 statistics one mode
+PASS PR5 statistics tied modes
+PASS PR5 statistics unique
+PASS PR5 statistics negative
+PASS PR5 statistics singleton
+PASS PR5 statistics integer extremes
+PASS PR5 statistics random 1
+PASS PR5 statistics random 2
+PASS PR5 statistics random 3
+PASS PR5 statistics random 4
+PASS PR5 statistics random 5
+PASS PR5 statistics random 6
+PASS PR5 statistics random 7
+PASS PR5 statistics random 8
+PASS PR5 statistics random 9
+PASS PR5 statistics random 10
+PASS PR5 statistics random 11
+PASS PR5 statistics random 12
+PASS PR5 statistics random 13
+PASS PR5 statistics random 14
+PASS PR5 statistics random 15
+PASS PR5 statistics random 16
+PASS PR5 statistics random 17
+PASS PR5 statistics random 18
+PASS PR5 statistics random 19
+PASS PR5 statistics random 20
+PASS PR5 statistics random 21
+PASS PR5 statistics random 22
+PASS PR5 statistics random 23
+PASS PR5 statistics random 24
+PASS PR5 statistics random 25
+PASS PR5 statistics random 26
+PASS PR5 statistics random 27
+PASS PR5 statistics random 28
+PASS PR5 statistics random 29
+PASS PR5 statistics random 30
+PASS PR5 reject invalid '0\n'
+PASS PR5 reject invalid '-1\n'
+PASS PR5 reject invalid 'abc\n'
+PASS PR5 reject invalid '10001\n'
+PASS PR5 reject invalid '2\n1\n'
+PASS PR5 reject invalid '1\n2147483648\n'
+PASS PR5 reject invalid '1\nx\n'
+PASS PR5 reject dimension ./array1d 0
+PASS PR5 reject dimension ./array2d 10000 10000
+PASS PR5 sanitizer build array1d
+PASS PR5 sanitizer array1d
+PASS PR5 sanitizer build array2d
+PASS PR5 sanitizer array2d
+PASS PR5 sanitizer build stats26
+PASS PR5 sanitizer stats26

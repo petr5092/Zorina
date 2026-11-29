@@ -1,0 +1,10 @@
+*.o
+*.so
+core
+/fork1
+/fork2
+/myexec
+/process
+/prog1
+/prog1_base
+/redirect

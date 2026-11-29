@@ -1,0 +1,30 @@
+$ ./pulse
+READY: both children stopped
+worker=1 pid=275 alive
+worker=2 pid=276 alive
+worker=2 pid=276 alive
+worker=1 pid=275 alive
+worker=1 pid=275 alive
+worker=2 pid=276 alive
+worker=2 pid=276 alive
+worker=1 pid=275 alive
+STOP: child 1, child 2 continues
+worker=2 pid=276 alive
+worker=2 pid=276 alive
+worker=2 pid=276 alive
+worker=2 pid=276 alive
+CONT: child 1
+worker=1 pid=275 alive
+worker=2 pid=276 alive
+worker=1 pid=275 alive
+worker=2 pid=276 alive
+worker=1 pid=275 alive
+worker=2 pid=276 alive
+worker=1 pid=275 alive
+worker=2 pid=276 alive
+worker=1 graceful exit
+REAP: pid=275 exit=0
+worker=2 graceful exit
+REAP: pid=276 exit=0
+
+exit_status=0

@@ -1,0 +1,2 @@
+READY pid=291 sleep=2 previous_alarm=0
+elapsed=2.000 usr1=1 old_alarm_delivered=0 previous_remaining=0

@@ -1,0 +1,13 @@
+/etc/termcap is absent; using fixtures/termcap (infocmp -Cr xterm).
+FILE=fixtures/termcap; press Ctrl+C for y/n/r.
+#	Reconstructed via infocmp from file: /usr/share/terminfo/x/xterm
+# (untranslatable capabilities removed to fit entry within 1023 bytes)
+
+Продолжать? [y/n/r] RESTART offset=0
+#	Reconstructed via infocmp from file: /usr/share/terminfo/x/xterm
+# (untranslatable capabilities removed to fit entry within 1023 bytes)
+
+Продолжать? [y/n/r] # (sgr removed to fit entry within 1023 bytes)
+# (acsc removed to fit entry within 1023 bytes)
+
+Продолжать? [y/n/r] 

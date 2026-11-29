@@ -1,0 +1,4 @@
+project/* text eol=lf
+logs/*.txt text eol=lf whitespace=-blank-at-eol
+*.docx binary
+*.pdf binary

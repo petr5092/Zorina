@@ -1,0 +1,6 @@
+*.o
+*.so
+core
+/elf_demo
+/elf_exec
+/elf_stripped

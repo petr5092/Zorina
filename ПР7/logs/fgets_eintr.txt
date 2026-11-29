@@ -1,0 +1,2 @@
+READY: fgets, alarm=1 second
+result=NULL signal=1 ferror=1 feof=0 errno=4 EINTR=1

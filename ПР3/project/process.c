@@ -26,7 +26,7 @@ int main(int argc, char **argv)
     printf("  [process] Дочерний процесс запущен! PID=%d, PPID=%d\n",
            (int)getpid(), (int)getppid());
     if (argc > 1) {
-        printf("  [process] Получено сообщение от родителя: "%s"\n", argv[1]);
+        printf("  [process] Получено сообщение от родителя: \"%s\"\n", argv[1]);
     }
     printf("  [process] Завершение работы дочернего процесса.\n");
     return 0;

@@ -1,0 +1,21 @@
+$ ./pulse_base
+Pid1 is alive
+Pid2 is alive
+Pid1 is alivePid2 is alive
+
+Pid1 is alivePid2 is alive
+
+Parent: first child stopped
+Pid2 is alive
+Pid2 is alive
+Pid2 is alive
+Parent: first child continued
+Pid1 is alive
+Pid2 is alive
+Pid1 is alive
+Pid2 is alive
+Pid1 is alive
+Pid2 is alive
+Parent: both children collected
+
+exit_status=0

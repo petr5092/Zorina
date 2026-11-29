@@ -1,0 +1,4 @@
+$ ./sleep_alarm_base
+alarm/pause baseline finished
+
+exit_status=0

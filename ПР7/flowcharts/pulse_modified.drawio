@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="pulse_modified">
+    <mxGraphModel page="1" pageWidth="1000" pageHeight="976">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n0" value="Начало и создание двух работников" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=0;fontSize=25;fillColor=#ffffff;strokeColor=#000000;">
+          <mxGeometry as="geometry" x="110" y="32" width="780" height="102" />
+        </mxCell>
+        <mxCell id="n1" value="Работники устанавливают SIGTERM handler&#10;Останавливаются до готовности родителя" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fontSize=25;fillColor=#ffffff;strokeColor=#000000;">
+          <mxGeometry as="geometry" x="110" y="167" width="780" height="102" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="n0" target="n1" style="endArrow=block;html=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="n2" value="waitpid подтверждает готовность&#10;SIGCONT запускает обоих" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fontSize=25;fillColor=#ffffff;strokeColor=#000000;">
+          <mxGeometry as="geometry" x="110" y="302" width="780" height="102" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n1" target="n2" style="endArrow=block;html=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="n3" value="Остановка и продолжение первого&#10;Второй продолжает работать" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fontSize=25;fillColor=#ffffff;strokeColor=#000000;">
+          <mxGeometry as="geometry" x="110" y="437" width="780" height="102" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="n2" target="n3" style="endArrow=block;html=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="n4" value="SIGTERM → флаг → штатный выход" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fontSize=25;fillColor=#ffffff;strokeColor=#000000;">
+          <mxGeometry as="geometry" x="110" y="572" width="780" height="102" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="n3" target="n4" style="endArrow=block;html=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="n5" value="waitpid каждого PID и проверка кода" parent="1" vertex="1" style="rounded=0;whiteSpace=wrap;html=0;fontSize=25;fillColor=#ffffff;strokeColor=#000000;">
+          <mxGeometry as="geometry" x="110" y="707" width="780" height="102" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="n4" target="n5" style="endArrow=block;html=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="n6" value="Конец" parent="1" vertex="1" style="rounded=1;whiteSpace=wrap;html=0;fontSize=25;fillColor=#ffffff;strokeColor=#000000;">
+          <mxGeometry as="geometry" x="110" y="842" width="780" height="102" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="n5" target="n6" style="endArrow=block;html=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,13 @@
+$ make -B all
+gcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 pulse_base.c common.c -o pulse_base
+gcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 pulse.c common.c -o pulse
+gcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 dividebyzero1.c common.c -o dividebyzero1
+gcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 dividebyzero2.c common.c -o dividebyzero2
+gcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 signal_shell.c common.c -o signal_shell
+gcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 termcap_view.c common.c -o termcap_view
+gcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 input_timeout.c common.c -o input_timeout
+gcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 fgets_interrupt.c common.c -o fgets_interrupt
+gcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 sleep_alarm_base.c common.c -o sleep_alarm_base
+gcc -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE -std=c89 -Wall -Wextra -pedantic -Werror -g -O0 sleep_alarm.c common.c -o sleep_alarm
+
+exit_status=0

@@ -1,0 +1,13 @@
+*.o
+*.so
+core
+/dividebyzero1
+/dividebyzero2
+/fgets_interrupt
+/input_timeout
+/pulse
+/pulse_base
+/signal_shell
+/sleep_alarm
+/sleep_alarm_base
+/termcap_view

@@ -1,0 +1,5 @@
+$ ./dividebyzero2
+Intentional integer division by zero on this Linux/x86-64 host.
+Received SIGFPE; terminating safely.
+
+exit_status=2

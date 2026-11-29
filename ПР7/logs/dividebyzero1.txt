@@ -1,0 +1,4 @@
+$ ./dividebyzero1
+Intentional integer division by zero (undefined behavior in C).
+
+exit_status=-8

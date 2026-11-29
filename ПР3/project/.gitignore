@@ -1,0 +1,7 @@
+*.o
+*.so
+core
+/format_io
+/process
+/prog1
+/welcome
